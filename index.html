@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>index</title>
+
+    <style>
+        body {
+            color: white;
+            text-align: center;
+            background-image: url('foto.jpg');
+            background-size: cover;
+            background-position: center;
+            font-family: 'Courier New', monospace;
+            padding: 20px;
+        }
+
+        h1 {
+            margin-bottom: 30px;
+        }
+
+        .image-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .image-row img {
+            width: 220px;
+            height: 320px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.4);
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 1s forwards;
+        }
+
+        .image-row img:nth-child(1) { animation-delay: 0.3s; }
+        .image-row img:nth-child(2) { animation-delay: 0.5s; }
+        .image-row img:nth-child(3) { animation-delay: 0.7s; }
+        .image-row img:nth-child(4) { animation-delay: 0.9s; }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .image-row {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .image-row img {
+                width: 80%;
+                height: auto;
+            }
+        }
+
+        video {
+            margin-top: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.4);
+        }
+
+        p {
+            max-width: 800px;
+            margin: 0 auto 20px auto;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>My Baby.</h1> 
+
+    <div class="image-row">
+        <img src="mamas.jpg" alt="Mama 1">
+        <img src="mamas2.jpg" alt="Mama 2">
+        <img src="mamas3.jpg" alt="Mama 3">
+        <img src="mamas4.jpg" alt="Mama 4">
+    </div>
+
+    <p>
+        In the symphony of life with which we dwell in,<br>
+        your laughter is the melody that makes my heart skip and sing.<br>
+        In the painting of each moment,<br>
+		Your smile is a burst of color that makes the image shine.<br>
+        In the story of my days, your words are the poetry that gives it meaning and pleasure.<br>
+        If you could see yourself through my eyes,<br>
+        you would know the joy you bring simply by being you.<br>
+        I watch you from across the room, sunlight in your smile.<br>
+        Your laughter rings out, soothing like a gentle tide.<br>
+        What stories and dreams swirl within you, I long to know,<br>
+        Your eyes, twin forests, deep and verdant,<br> 
+        where I go to wander daily in my mind, following imagined trails.<br>
+        That lead to whispered conversations, details unveiled.<br>
+        With patience and care, like a bird watcher still and quiet,<br> 
+        Hoping for a feathered glimpse, though shy, not to fright.<br> 
+        Lost in your world of melody and colors I cannot see,<br> 
+        I memorize each gesture, tuck them away with my affection.<br>
+        How your existence is a gift, one I unwrap each day,<br>
+        As I wait for our paths to cross in some destined way,<br> 
+        Where I can share the deep secret of my admiration,<br> 
+        And finally breathe easy, no longer in silent frustration.<br>
+        Where I can finally say I LOVE YOU Baby.<br>
+		Where my love for you knows no limit and is forever growing<br>
+		I will always be yours for as long as you remain mine,<br>
+		and I'll always choose you over everyone in this moment, time and space.<br>
+    </p>
+
+    <p>
+	Well, this is me proclaiming my love for you,<br>
+	And me claiming you as mine.</p>
+
+    <video src="Flowers.mp4" width="300" controls autoplay muted loop></video>
+
+    <p>Well, I got you flowers, even though they are only digital. &lt;3</p>
+</body>
+</html>
